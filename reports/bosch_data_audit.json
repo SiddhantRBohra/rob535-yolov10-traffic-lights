@@ -1,0 +1,25 @@
+{
+  "counts": {
+    "clipped_boxes": 13
+  },
+  "splits": {
+    "dev": {
+      "images": 1000,
+      "empty_images": 398,
+      "boxes": 2088,
+      "small_boxes": 1889,
+      "manifest_sha256": "05e787dc04fb53482df309d4cb3d3a72b2f445bdce905fd5f10fc48f554f8918"
+    },
+    "final": {
+      "images": 8334,
+      "empty_images": 1187,
+      "boxes": 13486,
+      "small_boxes": 12996,
+      "manifest_sha256": "7e11ae6e1926d538f6bc2bef28e2cb2d91df99b6866100c8d72cd81f3c327d0c"
+    }
+  },
+  "annotation_release": "bosch_bstld",
+  "train_label_sha256": "dd8a7b819018e7b2d0281ecca1ab0973f01f32d28b74ff3cd2310c6f3b154b41",
+  "final_label_sha256": "0323aedc010931eeb13dc7b381f790e9b7c7bfc1df9c37325113ec5815f1e9c2",
+  "coordinate_policy": "continuous xyxy; no +1 area; include valid occluded/off lights; repaired/removed boxes counted"
+}

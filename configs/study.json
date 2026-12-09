@@ -1,0 +1,24 @@
+{
+  "name": "ROB535 frozen YOLOv10-S traffic-light study",
+  "seed": 535,
+  "development_images": 1000,
+  "small_area_px2": 1024.0,
+  "match_iou": 0.5,
+  "merge_iou": 0.5,
+  "precision_target": 0.9,
+  "latency_target_ms": 50.0,
+  "score_floor": 0.001,
+  "max_detections": 300,
+  "warmup_images": 50,
+  "timing_repeats": 3,
+  "opencv_threads": 1,
+  "torch_cpu_threads": 2,
+  "use_tf32": false,
+  "settings": {
+    "F640": {"size": 640, "stride": null},
+    "F960": {"size": 960, "stride": null},
+    "F1280": {"size": 1280, "stride": null},
+    "T0": {"size": 640, "stride": 640},
+    "T20": {"size": 640, "stride": 512}
+  }
+}

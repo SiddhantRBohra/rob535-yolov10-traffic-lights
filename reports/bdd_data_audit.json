@@ -1,0 +1,26 @@
+{
+  "counts": {
+    "clipped_boxes": 0,
+    "zero_area_boxes_removed": 9
+  },
+  "splits": {
+    "dev": {
+      "images": 1000,
+      "empty_images": 433,
+      "boxes": 2604,
+      "small_boxes": 2283,
+      "manifest_sha256": "db9d6a1b5fc537e6f8120d4a0da10fa62c223d491b7f21a3678ae5a60ded0a98"
+    },
+    "final": {
+      "images": 10000,
+      "empty_images": 4347,
+      "boxes": 26885,
+      "small_boxes": 23707,
+      "manifest_sha256": "7a819e62630523b8f7dfd044707aa92d7faef1a2417f25de910920f69afd9b4a"
+    }
+  },
+  "annotation_release": "berkeley",
+  "train_label_sha256": "7f1f9043c70a6ff0788a323cfb914aeced109a37b7150740d670a347c881394a",
+  "final_label_sha256": "7f1f9043c70a6ff0788a323cfb914aeced109a37b7150740d670a347c881394a",
+  "coordinate_policy": "continuous xyxy; no +1 area; include valid occluded/off lights; repaired/removed boxes counted"
+}

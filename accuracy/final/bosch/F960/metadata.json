@@ -1,0 +1,34 @@
+{
+  "signature": {
+    "dataset": "bosch",
+    "split": "final",
+    "manifest_sha256": "7e11ae6e1926d538f6bc2bef28e2cb2d91df99b6866100c8d72cd81f3c327d0c",
+    "config_sha256": "1f39982ac1b445d3f70fcc961514b40059d8e7f384fcaa5aab03d4fd092608ba",
+    "exports_sha256": "1d8105988b7d431439a5009008d89efb6dbc7fc07c0937afc50cb9d18bebb00f",
+    "runtime_validation_sha256": "93b8728cbec48428d0334120086b78d4b66225c464d1c0e728fcb9da66cb903b",
+    "code_sha256": "57cd5e5e62a093d20c30238aa772df08f01df7e8ed78da494a0b59c436f770ec",
+    "limit": 0,
+    "setting": "F960",
+    "calibration_sha256": "48b3f88a4b1f007c013b3787f5319caa333c3dee7303049c1f034f560a9eee5c"
+  },
+  "status": "complete",
+  "mode": "accuracy_low_score_floor",
+  "n_images": 8334,
+  "environment": {
+    "python": "3.12.3",
+    "os": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+    "logical_cpus": 24,
+    "packages": {
+      "torch": "2.7.1+cu128",
+      "torchvision": "0.22.1+cu128",
+      "ultralytics": "8.3.161",
+      "numpy": "2.2.6",
+      "opencv-python": "4.11.0.86"
+    },
+    "gpu": "NVIDIA GeForce RTX 5090 Laptop GPU, 595.112.07, 24463 MiB, [N/A]",
+    "power_profile": "performance",
+    "git_commit": "fatal: not a git repository (or any of the parent directories): .git"
+  },
+  "prediction_sha256": "efdca327318cdae38d72075373d722648261fbf09e5e5358e1c12c153a6c05b9",
+  "cap_hit_images": 0
+}

@@ -1,0 +1,328 @@
+{
+  "model": {
+    "checkpoint_url": "https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov10s.pt",
+    "checkpoint_sha256": "65fa8332c38a7189597a268897bce6c1026f9499711b9761fb0c2c639b91d4d6",
+    "exports": {
+      "640": {
+        "path": "models/yolov10s_640.torchscript",
+        "sha256": "54cf99808dab3a2efcaadc8382193c9d8182b88e8baffdc5c77c9ea81ffaf710",
+        "input_size": 640
+      },
+      "960": {
+        "path": "models/yolov10s_960.torchscript",
+        "sha256": "ebb745642ba5a8189fab724725262d28ee2eae94f0978c319cc8f6a5cf92da53",
+        "input_size": 960
+      },
+      "1280": {
+        "path": "models/yolov10s_1280.torchscript",
+        "sha256": "8654e08224ddc6bba49f14bdcbdd90005e6130d221263ce482d04447d439f179",
+        "input_size": 1280
+      }
+    },
+    "runtime": "torchscript",
+    "device": "cuda:0",
+    "torch_version": "2.7.1+cu128",
+    "config_sha256": "1f39982ac1b445d3f70fcc961514b40059d8e7f384fcaa5aab03d4fd092608ba",
+    "precision": "FP32",
+    "tf32": false,
+    "ultralytics_version": "8.3.161",
+    "traffic_class": 9,
+    "head_class": "v10Detect"
+  },
+  "validation": {
+    "checks": {
+      "640": {
+        "images": 5,
+        "matched_boxes": 114,
+        "parity_passed": true,
+        "output_device": "cuda:0",
+        "cuda_event_probe_ms": 6.340799808502197
+      },
+      "960": {
+        "images": 5,
+        "matched_boxes": 137,
+        "parity_passed": true,
+        "output_device": "cuda:0",
+        "cuda_event_probe_ms": 10.942399978637695
+      },
+      "1280": {
+        "images": 5,
+        "matched_boxes": 153,
+        "parity_passed": true,
+        "output_device": "cuda:0",
+        "cuda_event_probe_ms": 18.273984909057617
+      }
+    },
+    "exports_sha256": "1d8105988b7d431439a5009008d89efb6dbc7fc07c0937afc50cb9d18bebb00f",
+    "config_sha256": "1f39982ac1b445d3f70fcc961514b40059d8e7f384fcaa5aab03d4fd092608ba",
+    "environment": {
+      "python": "3.12.3",
+      "os": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+      "logical_cpus": 24,
+      "packages": {
+        "torch": "2.7.1+cu128",
+        "torchvision": "0.22.1+cu128",
+        "ultralytics": "8.3.161",
+        "numpy": "2.2.6",
+        "opencv-python": "4.11.0.86"
+      },
+      "gpu": "NVIDIA GeForce RTX 5090 Laptop GPU, 595.112.07, 24463 MiB, [N/A]",
+      "power_profile": "performance",
+      "git_commit": "fatal: not a git repository (or any of the parent directories): .git"
+    },
+    "cpu_test_only": false
+  },
+  "config": {
+    "name": "ROB535 frozen YOLOv10-S traffic-light study",
+    "seed": 535,
+    "development_images": 1000,
+    "small_area_px2": 1024.0,
+    "match_iou": 0.5,
+    "merge_iou": 0.5,
+    "precision_target": 0.9,
+    "latency_target_ms": 50.0,
+    "score_floor": 0.001,
+    "max_detections": 300,
+    "warmup_images": 50,
+    "timing_repeats": 3,
+    "opencv_threads": 1,
+    "torch_cpu_threads": 2,
+    "use_tf32": false,
+    "settings": {
+      "F640": {
+        "size": 640,
+        "stride": null
+      },
+      "F960": {
+        "size": 960,
+        "stride": null
+      },
+      "F1280": {
+        "size": 1280,
+        "stride": null
+      },
+      "T0": {
+        "size": 640,
+        "stride": 640
+      },
+      "T20": {
+        "size": 640,
+        "stride": 512
+      }
+    }
+  },
+  "datasets": {
+    "bdd": {
+      "protocol_sha256": "3936c5899aa7c83d91e74223b23bbe022740d80e75458234f34c77502671cdac",
+      "audit": {
+        "counts": {
+          "clipped_boxes": 0,
+          "zero_area_boxes_removed": 9
+        },
+        "splits": {
+          "dev": {
+            "images": 1000,
+            "empty_images": 433,
+            "boxes": 2604,
+            "small_boxes": 2283,
+            "manifest_sha256": "db9d6a1b5fc537e6f8120d4a0da10fa62c223d491b7f21a3678ae5a60ded0a98"
+          },
+          "final": {
+            "images": 10000,
+            "empty_images": 4347,
+            "boxes": 26885,
+            "small_boxes": 23707,
+            "manifest_sha256": "7a819e62630523b8f7dfd044707aa92d7faef1a2417f25de910920f69afd9b4a"
+          }
+        },
+        "annotation_release": "berkeley",
+        "train_label_sha256": "7f1f9043c70a6ff0788a323cfb914aeced109a37b7150740d670a347c881394a",
+        "final_label_sha256": "7f1f9043c70a6ff0788a323cfb914aeced109a37b7150740d670a347c881394a",
+        "coordinate_policy": "continuous xyxy; no +1 area; include valid occluded/off lights; repaired/removed boxes counted"
+      },
+      "thresholds": {
+        "F640": {
+          "threshold": 0.5581802129745483,
+          "feasible": true,
+          "selection": "max_small_recall_at_target_precision",
+          "tp": 122,
+          "fp": 13,
+          "small_tp": 42,
+          "precision": 0.9037037037037037,
+          "recall": 0.04685099846390169,
+          "small_recall": 0.018396846254927726,
+          "fp_per_image": 0.013,
+          "ap50": 0.19751873551834273,
+          "prediction_sha256": "38171a79ca7f274c43d6818f125df113efe208292351801e3733e42c5d6ca3ca",
+          "cap_hit_images": 0
+        },
+        "F960": {
+          "threshold": 0.6076099276542664,
+          "feasible": true,
+          "selection": "max_small_recall_at_target_precision",
+          "tp": 180,
+          "fp": 19,
+          "small_tp": 85,
+          "precision": 0.9045226130653267,
+          "recall": 0.06912442396313365,
+          "small_recall": 0.03723171265878231,
+          "fp_per_image": 0.019,
+          "ap50": 0.3166041607814745,
+          "prediction_sha256": "91af67588db986310af7440f2bcd25630c69ac071f4c0146ca2654a01b6fdfa7",
+          "cap_hit_images": 0
+        },
+        "F1280": {
+          "threshold": 0.5918393731117249,
+          "feasible": true,
+          "selection": "max_small_recall_at_target_precision",
+          "tp": 231,
+          "fp": 25,
+          "small_tp": 132,
+          "precision": 0.90234375,
+          "recall": 0.08870967741935484,
+          "small_recall": 0.05781865965834428,
+          "fp_per_image": 0.025,
+          "ap50": 0.35615803771244264,
+          "prediction_sha256": "2e69c8f354300671c8a86d199e6099658d9235479e3f97045d235a52ee7afc35",
+          "cap_hit_images": 0
+        },
+        "T0": {
+          "threshold": 0.6046522259712219,
+          "feasible": true,
+          "selection": "max_small_recall_at_target_precision",
+          "tp": 201,
+          "fp": 21,
+          "small_tp": 112,
+          "precision": 0.9054054054054054,
+          "recall": 0.0771889400921659,
+          "small_recall": 0.049058256679807274,
+          "fp_per_image": 0.021,
+          "ap50": 0.32761812375810384,
+          "prediction_sha256": "923162ac7804d74156782423aa49622e1ca00ab98a804230eb5879535f6a41a1",
+          "cap_hit_images": 18
+        },
+        "T20": {
+          "threshold": 0.5923329591751099,
+          "feasible": true,
+          "selection": "max_small_recall_at_target_precision",
+          "tp": 211,
+          "fp": 23,
+          "small_tp": 117,
+          "precision": 0.9017094017094017,
+          "recall": 0.08102918586789555,
+          "small_recall": 0.051248357424441525,
+          "fp_per_image": 0.023,
+          "ap50": 0.33707134826381796,
+          "prediction_sha256": "26d52f6264c63ee163b404d92af5f2deb9731283e065fcb606951ed56cb9ce38",
+          "cap_hit_images": 24
+        }
+      }
+    },
+    "bosch": {
+      "protocol_sha256": "53f833ed5e41064bdc05bc7e5180f0154cc4765b5ee2ef541a91faff79ffc6f2",
+      "audit": {
+        "counts": {
+          "clipped_boxes": 13
+        },
+        "splits": {
+          "dev": {
+            "images": 1000,
+            "empty_images": 398,
+            "boxes": 2088,
+            "small_boxes": 1889,
+            "manifest_sha256": "05e787dc04fb53482df309d4cb3d3a72b2f445bdce905fd5f10fc48f554f8918"
+          },
+          "final": {
+            "images": 8334,
+            "empty_images": 1187,
+            "boxes": 13486,
+            "small_boxes": 12996,
+            "manifest_sha256": "7e11ae6e1926d538f6bc2bef28e2cb2d91df99b6866100c8d72cd81f3c327d0c"
+          }
+        },
+        "annotation_release": "bosch_bstld",
+        "train_label_sha256": "dd8a7b819018e7b2d0281ecca1ab0973f01f32d28b74ff3cd2310c6f3b154b41",
+        "final_label_sha256": "0323aedc010931eeb13dc7b381f790e9b7c7bfc1df9c37325113ec5815f1e9c2",
+        "coordinate_policy": "continuous xyxy; no +1 area; include valid occluded/off lights; repaired/removed boxes counted"
+      },
+      "thresholds": {
+        "F640": {
+          "threshold": 0.8930679559707642,
+          "feasible": true,
+          "selection": "max_small_recall_at_target_precision",
+          "tp": 2,
+          "fp": 0,
+          "small_tp": 2,
+          "precision": 1.0,
+          "recall": 0.0009578544061302681,
+          "small_recall": 0.0010587612493382743,
+          "fp_per_image": 0.0,
+          "ap50": 0.26876729545131944,
+          "prediction_sha256": "ad7c06e4b4f75d84ba5da306335bfb38035eed7e472f1e8d9aea12b9d318f57c",
+          "cap_hit_images": 0
+        },
+        "F960": {
+          "threshold": 0.9069220423698425,
+          "feasible": true,
+          "selection": "max_small_recall_at_target_precision",
+          "tp": 1,
+          "fp": 0,
+          "small_tp": 0,
+          "precision": 1.0,
+          "recall": 0.0004789272030651341,
+          "small_recall": 0.0,
+          "fp_per_image": 0.0,
+          "ap50": 0.3735012617891039,
+          "prediction_sha256": "200c2a371606b08c29a6a6f515611204f1482879ba7a26c113c5c713c0b257b9",
+          "cap_hit_images": 0
+        },
+        "F1280": {
+          "threshold": 0.9097371697425842,
+          "feasible": true,
+          "selection": "max_small_recall_at_target_precision",
+          "tp": 1,
+          "fp": 0,
+          "small_tp": 0,
+          "precision": 1.0,
+          "recall": 0.0004789272030651341,
+          "small_recall": 0.0,
+          "fp_per_image": 0.0,
+          "ap50": 0.4389487898373764,
+          "prediction_sha256": "ce613e1bdb42ffd02f381aa2c304b789b16793383344fa762db95ea3bf375375",
+          "cap_hit_images": 0
+        },
+        "T0": {
+          "threshold": 0.347573459148407,
+          "feasible": false,
+          "selection": "F1_fallback_precision_target_unmet",
+          "tp": 1010,
+          "fp": 861,
+          "small_tp": 840,
+          "precision": 0.5398182789951897,
+          "recall": 0.4837164750957854,
+          "small_recall": 0.4446797247220752,
+          "fp_per_image": 0.861,
+          "ap50": 0.41853349667177947,
+          "prediction_sha256": "5f3ac2b5ca8185ef6860ab4b5d44c078d767330e9fc1614243fa6089fd908807",
+          "cap_hit_images": 0
+        },
+        "T20": {
+          "threshold": 0.34653761982917786,
+          "feasible": false,
+          "selection": "F1_fallback_precision_target_unmet",
+          "tp": 1043,
+          "fp": 879,
+          "small_tp": 868,
+          "precision": 0.5426638917793964,
+          "recall": 0.49952107279693486,
+          "small_recall": 0.45950238221281103,
+          "fp_per_image": 0.879,
+          "ap50": 0.4364533860225816,
+          "prediction_sha256": "15038fd62bd25fe60d4e24f2b4874bf3b5d96502a5c019d9b92e81cb0a635464",
+          "cap_hit_images": 1
+        }
+      }
+    }
+  },
+  "summary_sha256": "b5dcd1a49762fc70784d15aeb82789062cc762412fe1d7bb8188355163719533"
+}

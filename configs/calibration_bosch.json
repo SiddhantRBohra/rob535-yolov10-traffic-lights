@@ -1,0 +1,82 @@
+{
+  "dataset": "bosch",
+  "protocol_sha256": "53f833ed5e41064bdc05bc7e5180f0154cc4765b5ee2ef541a91faff79ffc6f2",
+  "thresholds": {
+    "F640": {
+      "threshold": 0.8930679559707642,
+      "feasible": true,
+      "selection": "max_small_recall_at_target_precision",
+      "tp": 2,
+      "fp": 0,
+      "small_tp": 2,
+      "precision": 1.0,
+      "recall": 0.0009578544061302681,
+      "small_recall": 0.0010587612493382743,
+      "fp_per_image": 0.0,
+      "ap50": 0.26876729545131944,
+      "prediction_sha256": "ad7c06e4b4f75d84ba5da306335bfb38035eed7e472f1e8d9aea12b9d318f57c",
+      "cap_hit_images": 0
+    },
+    "F960": {
+      "threshold": 0.9069220423698425,
+      "feasible": true,
+      "selection": "max_small_recall_at_target_precision",
+      "tp": 1,
+      "fp": 0,
+      "small_tp": 0,
+      "precision": 1.0,
+      "recall": 0.0004789272030651341,
+      "small_recall": 0.0,
+      "fp_per_image": 0.0,
+      "ap50": 0.3735012617891039,
+      "prediction_sha256": "200c2a371606b08c29a6a6f515611204f1482879ba7a26c113c5c713c0b257b9",
+      "cap_hit_images": 0
+    },
+    "F1280": {
+      "threshold": 0.9097371697425842,
+      "feasible": true,
+      "selection": "max_small_recall_at_target_precision",
+      "tp": 1,
+      "fp": 0,
+      "small_tp": 0,
+      "precision": 1.0,
+      "recall": 0.0004789272030651341,
+      "small_recall": 0.0,
+      "fp_per_image": 0.0,
+      "ap50": 0.4389487898373764,
+      "prediction_sha256": "ce613e1bdb42ffd02f381aa2c304b789b16793383344fa762db95ea3bf375375",
+      "cap_hit_images": 0
+    },
+    "T0": {
+      "threshold": 0.347573459148407,
+      "feasible": false,
+      "selection": "F1_fallback_precision_target_unmet",
+      "tp": 1010,
+      "fp": 861,
+      "small_tp": 840,
+      "precision": 0.5398182789951897,
+      "recall": 0.4837164750957854,
+      "small_recall": 0.4446797247220752,
+      "fp_per_image": 0.861,
+      "ap50": 0.41853349667177947,
+      "prediction_sha256": "5f3ac2b5ca8185ef6860ab4b5d44c078d767330e9fc1614243fa6089fd908807",
+      "cap_hit_images": 0
+    },
+    "T20": {
+      "threshold": 0.34653761982917786,
+      "feasible": false,
+      "selection": "F1_fallback_precision_target_unmet",
+      "tp": 1043,
+      "fp": 879,
+      "small_tp": 868,
+      "precision": 0.5426638917793964,
+      "recall": 0.49952107279693486,
+      "small_recall": 0.45950238221281103,
+      "fp_per_image": 0.879,
+      "ap50": 0.4364533860225816,
+      "prediction_sha256": "15038fd62bd25fe60d4e24f2b4874bf3b5d96502a5c019d9b92e81cb0a635464",
+      "cap_hit_images": 1
+    }
+  },
+  "fallback_policy": "F1 operating point reported as dev-infeasible if no threshold achieves target precision"
+}

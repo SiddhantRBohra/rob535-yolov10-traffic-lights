@@ -1,0 +1,32 @@
+{
+  "python": "3.12.3",
+  "os": "Linux-7.0.0-31-generic-x86_64-with-glibc2.39",
+  "logical_cpus": 24,
+  "packages": {
+    "torch": "2.7.1+cu128",
+    "torchvision": "0.22.1+cu128",
+    "ultralytics": "8.3.161",
+    "numpy": "2.2.6",
+    "opencv-python": "4.11.0.86"
+  },
+  "gpu": "NVIDIA GeForce RTX 5090 Laptop GPU, 595.84, 24463 MiB, [N/A]",
+  "power_profile": "performance",
+  "git_commit": "fatal: not a git repository (or any of the parent directories): .git",
+  "disk_free_gib": 359.9,
+  "torch_cuda_build": "12.8",
+  "torch_cuda_available": true,
+  "gpu_capability": [
+    12,
+    0
+  ],
+  "torch_arch_list": [
+    "sm_75",
+    "sm_80",
+    "sm_86",
+    "sm_90",
+    "sm_100",
+    "sm_120",
+    "compute_120"
+  ],
+  "cuda_convolution_passed": true
+}

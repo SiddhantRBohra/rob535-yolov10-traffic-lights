@@ -1,0 +1,2 @@
+[console_scripts]
+rob535 = rob535.cli:main
