@@ -1,7 +1,5 @@
 # ROB 535 traffic light detection experiment
 
-**Ubuntu 24.04 · Frozen YOLOv10-S · BDD100K and Bosch Small Traffic Lights**
-
 This repository implements our proposal as a reproducible inference study. It answers this question: **Which input configuration detects the most small traffic lights at a measured 95th-percentile latency of 50 ms or less, while retaining at least 90% precision?**
 
 The model outputs traffic-light bounding boxes in dashboard-camera images. If the box is missing, a later state classifier has no crop to inspect. A small box in the image is a proxy for a visually difficult light. Range in meters, light state, lane relevance and vehicle behavior are outside the experiment's measurements.
